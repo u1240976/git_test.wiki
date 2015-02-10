@@ -1,4 +1,4 @@
-This is side bar
+This is side bar.
 
-- item1
-- item2
+* item1
+* item2
