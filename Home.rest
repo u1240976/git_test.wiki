@@ -1,7 +1,0 @@
-Welcome to the git_test wiki!
-
-Example
-
-- first page
-- second page
-- third page
